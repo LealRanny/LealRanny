@@ -2,7 +2,7 @@
 
 **`Desenvolvedora`**
 
-Me chamo Ranny Fábela, tenho 19 anos e sou natural do Piauí. Estou cursando Análise e Desenvolvimento de Sistemas no IFSP. Amo a tecnologia, tenho um leve fascínio por backend, e pretendo focar na área de white hat futuramente.
+Oiê, eu me chamo Ranny Fábela, tenho 19 anos e sou piauiense. Curso Análise e Desenvolvimento de Sistemas no IFSP. Amo a tecnologia, tenho fascínio por backend, e pretendo me desenvolver na área de white hat futuramente. Não tenho moldes exatos de como estar e atuar nessa área de T.I no geral, mas o que mais vivo todos os dias literalmente, é a constante abertura á adaptações e flexibilidades em aprender.
 
 <p align="left">
     <a href="https://github.com/LealRanny?tab=repositories&sort=stargazers">
